@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_customer" />
+  <EntityRelationship Name="business_unit_ya_seattype" />
+  <EntityRelationship Name="business_unit_ya_smoketype" />
+  <EntityRelationship Name="business_unit_ya_status" />
+  <EntityRelationship Name="lk_ya_customer_createdby" />
+  <EntityRelationship Name="lk_ya_customer_modifiedby" />
+  <EntityRelationship Name="lk_ya_seattype_createdby" />
+  <EntityRelationship Name="lk_ya_seattype_modifiedby" />
+  <EntityRelationship Name="lk_ya_smoketype_createdby" />
+  <EntityRelationship Name="lk_ya_smoketype_modifiedby" />
+  <EntityRelationship Name="lk_ya_status_createdby" />
+  <EntityRelationship Name="lk_ya_status_modifiedby" />
+  <EntityRelationship Name="owner_ya_customer" />
+  <EntityRelationship Name="owner_ya_seattype" />
+  <EntityRelationship Name="owner_ya_smoketype" />
+  <EntityRelationship Name="owner_ya_status" />
+  <EntityRelationship Name="team_ya_customer" />
+  <EntityRelationship Name="team_ya_seattype" />
+  <EntityRelationship Name="team_ya_smoketype" />
+  <EntityRelationship Name="team_ya_status" />
+  <EntityRelationship Name="user_ya_customer" />
+  <EntityRelationship Name="user_ya_seattype" />
+  <EntityRelationship Name="user_ya_smoketype" />
+  <EntityRelationship Name="user_ya_status" />
+  <EntityRelationship Name="ya_Customer_seatType_ya_SeatType" />
+  <EntityRelationship Name="ya_Customer_smokeType_ya_SmokeType" />
+  <EntityRelationship Name="ya_Customer_status_ya_Status" />
+</EntityRelationships>
