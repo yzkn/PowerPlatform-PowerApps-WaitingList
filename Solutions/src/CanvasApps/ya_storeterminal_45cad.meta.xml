@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>ya_storeterminal_45cad</Name>
+  <AppVersion>2026-12-24T00:00:00Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.21094.25.0</CreatedByClientVersion>
+  <MinClientVersion>3.21094.25.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"640","primaryDeviceHeight":"1136","sienaVersion":"870a7bc6-8546-4a83-ac5d-a29c0b5eb2ce","deviceCapabilities":"webcam","supportsPortrait":"true","supportsLandscape":"false","primaryFormFactor":"Phone","publisherVersion":"3.21094.25","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>rgba(246, 88, 16, 1)</BackgroundColor>
+  <DisplayName>StoreTerminal</DisplayName>
+  <Description xsi:nil="true"></Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher xsi:nil="true"></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{}</ConnectionReferences>
+  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified"}},"dataSources":{"Customers":{"entitySetName":"ya_customers","logicalName":"ya_customer"},"SeatTypes":{"entitySetName":"ya_seattypes","logicalName":"ya_seattype"},"SmokeTypes":{"entitySetName":"ya_smoketypes","logicalName":"ya_smoketype"},"Statuses":{"entitySetName":"ya_statuses","logicalName":"ya_status"}}}}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>0</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"logicalname":"ya_customer","componenttype":1},{"logicalname":"ya_seattype","componenttype":1},{"logicalname":"ya_smoketype","componenttype":1},{"logicalname":"ya_status","componenttype":1}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/ya_storeterminal_45cad_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/ya_storeterminal_45cad_DocumentUri.msapp</DocumentUri>
+</CanvasApp>
